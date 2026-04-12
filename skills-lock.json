@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "x-twitter": {
+      "source": "alberduris/skills",
+      "sourceType": "github",
+      "computedHash": "6f2890b509b4902455cba9c2603a09312081a2a05c6c6b3f74b6a9bfc048cdda"
+    }
+  }
+}
